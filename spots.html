@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>全国心霊スポット - 見て読んでゾッとする心霊サイト</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@300;400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="fog-overlay"></div>
+    
+    <header class="header">
+        <nav class="nav">
+            <div class="logo">
+                <h1><a href="index.html">見て読んでゾッとする心霊サイト</a></h1>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">ホーム</a></li>
+                <li><a href="stories.html" class="nav-link">怖い話特集</a></li>
+                <li><a href="videos.html" class="nav-link">動画特集</a></li>
+                <li><a href="spots.html" class="nav-link active">心霊スポット</a></li>
+                <li><a href="diagnosis.html" class="nav-link">心霊診断</a></li>
+                <li><a href="live.html" class="nav-link">リアルタイム体験談</a></li>
+                <li><a href="submit.html" class="nav-link">投稿する</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </nav>
+    </header>
+
+    <main class="main">
+        <section class="page-hero">
+            <div class="container">
+                <h1 class="page-title">全国心霊スポット</h1>
+                <p class="page-description">日本全国の有名心霊スポットを安全な場所のみ厳選してご紹介</p>
+                <div class="danger-warning">
+                    <span class="warning-icon">⚠️</span>
+                    <p>無断侵入は法律で禁じられています。訪問は自己責任でお願いします。</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="spots-section">
+            <div class="container">
+                <div class="spots-filter">
+                    <button class="filter-btn active" data-region="all">全国</button>
+                    <button class="filter-btn" data-region="kanto">関東</button>
+                    <button class="filter-btn" data-region="kansai">関西</button>
+                    <button class="filter-btn" data-region="chubu">中部</button>
+                    <button class="filter-btn" data-region="tohoku">東北</button>
+                    <button class="filter-btn" data-region="kyushu">九州</button>
+                    <button class="filter-btn" data-region="other">その他</button>
+                </div>
+
+                <div class="spots-grid">
+                    <div class="spot-card" data-region="kanto">
+                        <div class="spot-image">
+                            <div class="placeholder-image">🏚️</div>
+                            <div class="danger-level danger-high">危険度: ★★★★☆</div>
+                        </div>
+                        <div class="spot-info">
+                            <h3 class="spot-name">青木ヶ原樹海</h3>
+                            <p class="spot-location">📍 山梨県富士河口湖町</p>
+                            <p class="spot-description">
+                                富士山麓に広がる広大な原生林。迷いやすい地形で知られ、
+                                多くの心霊体験談が報告されています。現在は観光地として整備されており、
+                                遊歩道での散策は安全です。
+                            </p>
+                            <div class="spot-details">
+                                <span class="spot-type">自然系</span>
+                                <span class="spot-access">公共交通機関でアクセス可能</span>
+                            </div>
+                            <div class="spot-warnings">
+                                <p><strong>注意事項:</strong> 遊歩道以外への立ち入り禁止、ガイド同行推奨</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="spot-card" data-region="kansai">
+                        <div class="spot-image">
+                            <div class="placeholder-image">⛩️</div>
+                            <div class="danger-level danger-medium">危険度: ★★★☆☆</div>
+                        </div>
+                        <div class="spot-info">
+                            <h3 class="spot-name">貴船神社</h3>
+                            <p class="spot-location">📍 京都府京都市左京区</p>
+                            <p class="spot-description">
+                                縁結びで有名な神社ですが、古くから「丑の刻参り」の舞台としても知られています。
+                                現在は観光地として多くの参拝者が訪れる安全な場所です。
+                            </p>
+                            <div class="spot-details">
+                                <span class="spot-type">神社・寺院</span>
+                                <span class="spot-access">電車・バスでアクセス可能</span>
+                            </div>
+                            <div class="spot-warnings">
+                                <p><strong>注意事項:</strong> 参拝時間を守る、騒がない</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="spot-card" data-region="kanto">
+                        <div class="spot-image">
+                            <div class="placeholder-image">🌉</div>
+                            <div class="danger-level danger-low">危険度: ★★☆☆☆</div>
+                        </div>
+                        <div class="spot-info">
+                            <h3 class="spot-name">レインボーブリッジ</h3>
+                            <p class="spot-location">📍 東京都港区・江東区</p>
+                            <p class="spot-description">
+                                東京湾に架かる美しい橋ですが、深夜には不可解な目撃談が多数報告されています。
+                                現在は観光スポットとして多くの人が訪れる安全な場所です。
+                            </p>
+                            <div class="spot-details">
+                                <span class="spot-type">建造物</span>
+                                <span class="spot-access">電車・車でアクセス可能</span>
+                            </div>
+                            <div class="spot-warnings">
+                                <p><strong>注意事項:</strong> 歩行者専用通路の利用時間を確認</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="spot-card" data-region="chubu">
+                        <div class="spot-image">
+                            <div class="placeholder-image">🏔️</div>
+                            <div class="danger-level danger-high">危険度: ★★★★☆</div>
+                        </div>
+                        <div class="spot-info">
+                            <h3 class="spot-name">立山連峰</h3>
+                            <p class="spot-location">📍 富山県立山町</p>
+                            <p class="spot-description">
+                                日本三霊山の一つで、古くから霊場として知られています。
+                                登山道は整備されており、適切な装備と計画があれば安全に登山できます。
+                            </p>
+                            <div class="spot-details">
+                                <span class="spot-type">山岳・霊場</span>
+                                <span class="spot-access">ケーブルカー・バスでアクセス</span>
+                            </div>
+                            <div class="spot-warnings">
+                                <p><strong>注意事項:</strong> 登山届の提出、適切な装備必須</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="spot-card" data-region="tohoku">
+                        <div class="spot-image">
+                            <div class="placeholder-image">🏯</div>
+                            <div class="danger-level danger-medium">危険度: ★★★☆☆</div>
+                        </div>
+                        <div class="spot-info">
+                            <h3 class="spot-name">会津若松城</h3>
+                            <p class="spot-location">📍 福島県会津若松市</p>
+                            <p class="spot-description">
+                                戊辰戦争の舞台となった歴史ある城。多くの武士たちの霊が出ると言われていますが、
+                                現在は観光地として整備され、安全に見学できます。
+                            </p>
+                            <div class="spot-details">
+                                <span class="spot-type">城郭・史跡</span>
+                                <span class="spot-access">電車・バスでアクセス可能</span>
+                            </div>
+                            <div class="spot-warnings">
+                                <p><strong>注意事項:</strong> 開館時間を守る、史跡を大切に</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="spot-card" data-region="kyushu">
+                        <div class="spot-image">
+                            <div class="placeholder-image">🌋</div>
+                            <div class="danger-level danger-high">危険度: ★★★★★</div>
+                        </div>
+                        <div class="spot-info">
+                            <h3 class="spot-name">阿蘇山</h3>
+                            <p class="spot-location">📍 熊本県阿蘇市</p>
+                            <p class="spot-description">
+                                活火山として知られる阿蘇山。古くから霊山として崇められ、
+                                多くの霊的体験が報告されています。火山活動に注意が必要です。
+                            </p>
+                            <div class="spot-details">
+                                <span class="spot-type">火山・霊場</span>
+                                <span class="spot-access">車・バスでアクセス</span>
+                            </div>
+                            <div class="spot-warnings">
+                                <p><strong>注意事項:</strong> 火山活動レベルの確認必須、立入規制に従う</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="load-more">
+                    <button class="btn btn-secondary" onclick="loadMoreSpots()">もっと見る</button>
+                </div>
+            </div>
+        </section>
+
+        <section class="safety-guidelines">
+            <div class="container">
+                <h2 class="section-title">安全な心霊スポット探訪のために</h2>
+                <div class="guidelines-grid">
+                    <div class="guideline-item">
+                        <h3>🚫 法的注意事項</h3>
+                        <ul>
+                            <li>私有地への無断侵入は絶対に禁止</li>
+                            <li>立入禁止区域には絶対に入らない</li>
+                            <li>深夜の騒音で近隣住民に迷惑をかけない</li>
+                        </ul>
+                    </div>
+                    <div class="guideline-item">
+                        <h3>⚠️ 安全対策</h3>
+                        <ul>
+                            <li>必ず複数人で行動する</li>
+                            <li>事前に家族・友人に行き先を伝える</li>
+                            <li>携帯電話の充電を確認</li>
+                            <li>懐中電灯など必要な装備を準備</li>
+                        </ul>
+                    </div>
+                    <div class="guideline-item">
+                        <h3>🏥 緊急時対応</h3>
+                        <ul>
+                            <li>緊急連絡先を控えておく</li>
+                            <li>最寄りの病院・警察署を確認</li>
+                            <li>体調不良時は無理をしない</li>
+                            <li>危険を感じたら即座に退避</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 見て読んでゾッとする心霊サイト. All rights reserved.</p>
+            <p class="disclaimer">※心霊スポットへの訪問は自己責任です。法律を守り、安全に配慮してください。</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script src="spots.js"></script>
+</body>
+</html>

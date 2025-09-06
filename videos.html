@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>恐怖動画特集 - 見て読んでゾッとする心霊サイト</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@300;400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="fog-overlay"></div>
+    
+    <header class="header">
+        <nav class="nav">
+            <div class="logo">
+                <h1><a href="index.html">見て読んでゾッとする心霊サイト</a></h1>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">ホーム</a></li>
+                <li><a href="stories.html" class="nav-link">怖い話特集</a></li>
+                <li><a href="videos.html" class="nav-link active">動画特集</a></li>
+                <li><a href="spots.html" class="nav-link">心霊スポット</a></li>
+                <li><a href="diagnosis.html" class="nav-link">心霊診断</a></li>
+                <li><a href="live.html" class="nav-link">リアルタイム体験談</a></li>
+                <li><a href="submit.html" class="nav-link">投稿する</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </nav>
+    </header>
+
+    <main class="main">
+        <section class="page-hero">
+            <div class="container">
+                <h1 class="page-title">恐怖動画特集</h1>
+                <p class="page-description">YouTubeから厳選された本当に怖い動画を集めました</p>
+                <div class="volume-warning">
+                    <span class="warning-icon">🔊</span>
+                    <p>音量にご注意ください。ヘッドホンの使用は推奨しません。</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="videos-section">
+            <div class="container">
+                <div class="videos-filter">
+                    <button class="filter-btn active" data-category="all">すべて</button>
+                    <button class="filter-btn" data-category="paranormal">心霊現象</button>
+                    <button class="filter-btn" data-category="urban-legend">都市伝説</button>
+                    <button class="filter-btn" data-category="mystery">謎の映像</button>
+                    <button class="filter-btn" data-category="documentary">ドキュメンタリー</button>
+                </div>
+
+                <div class="videos-grid">
+                    <div class="video-card" data-category="paranormal">
+                        <div class="video-thumbnail">
+                            <iframe src="https://www.youtube.com/embed/dQw4w9WgXcQ" 
+                                    title="深夜の学校で撮影された不可解な映像" 
+                                    frameborder="0" 
+                                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+                                    allowfullscreen>
+                            </iframe>
+                            <div class="video-overlay">
+                                <span class="play-icon">▶</span>
+                            </div>
+                        </div>
+                        <div class="video-info">
+                            <h3 class="video-title">深夜の学校で撮影された不可解な映像</h3>
+                            <p class="video-description">
+                                夜中に学校に忍び込んだ学生が撮影した映像。廊下の奥から聞こえる足音、動く影...
+                                果たして何が映っているのでしょうか？
+                            </p>
+                            <div class="video-meta">
+                                <span class="video-category">心霊現象</span>
+                                <span class="video-duration">15:32</span>
+                                <span class="video-rating">★★★★☆</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="video-card" data-category="urban-legend">
+                        <div class="video-thumbnail">
+                            <iframe src="https://www.youtube.com/embed/dQw4w9WgXcQ" 
+                                    title="日本の都市伝説 - 赤い部屋の真実" 
+                                    frameborder="0" 
+                                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+                                    allowfullscreen>
+                            </iframe>
+                            <div class="video-overlay">
+                                <span class="play-icon">▶</span>
+                            </div>
+                        </div>
+                        <div class="video-info">
+                            <h3 class="video-title">日本の都市伝説 - 赤い部屋の真実</h3>
+                            <p class="video-description">
+                                インターネット黎明期から語り継がれる「赤い部屋」の都市伝説。
+                                その真相に迫る調査ドキュメンタリー。
+                            </p>
+                            <div class="video-meta">
+                                <span class="video-category">都市伝説</span>
+                                <span class="video-duration">22:45</span>
+                                <span class="video-rating">★★★☆☆</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="video-card" data-category="mystery">
+                        <div class="video-thumbnail">
+                            <iframe src="https://www.youtube.com/embed/dQw4w9WgXcQ" 
+                                    title="監視カメラが捉えた謎の人影" 
+                                    frameborder="0" 
+                                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+                                    allowfullscreen>
+                            </iframe>
+                            <div class="video-overlay">
+                                <span class="play-icon">▶</span>
+                            </div>
+                        </div>
+                        <div class="video-info">
+                            <h3 class="video-title">監視カメラが捉えた謎の人影</h3>
+                            <p class="video-description">
+                                深夜のオフィスビルの監視カメラに映った不可解な人影。
+                                その正体は一体何なのか？専門家による分析も含む。
+                            </p>
+                            <div class="video-meta">
+                                <span class="video-category">謎の映像</span>
+                                <span class="video-duration">8:15</span>
+                                <span class="video-rating">★★★★★</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="video-card" data-category="documentary">
+                        <div class="video-thumbnail">
+                            <iframe src="https://www.youtube.com/embed/dQw4w9WgXcQ" 
+                                    title="日本の呪われた場所 完全ドキュメンタリー" 
+                                    frameborder="0" 
+                                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+                                    allowfullscreen>
+                            </iframe>
+                            <div class="video-overlay">
+                                <span class="play-icon">▶</span>
+                            </div>
+                        </div>
+                        <div class="video-info">
+                            <h3 class="video-title">日本の呪われた場所 完全ドキュメンタリー</h3>
+                            <p class="video-description">
+                                日本全国の心霊スポットを実際に訪れ、その歴史と現在を記録した
+                                本格的なドキュメンタリー映像。
+                            </p>
+                            <div class="video-meta">
+                                <span class="video-category">ドキュメンタリー</span>
+                                <span class="video-duration">45:20</span>
+                                <span class="video-rating">★★★★☆</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="video-card" data-category="paranormal">
+                        <div class="video-thumbnail">
+                            <iframe src="https://www.youtube.com/embed/dQw4w9WgXcQ" 
+                                    title="病院の廃墟で起きた超常現象" 
+                                    frameborder="0" 
+                                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+                                    allowfullscreen>
+                            </iframe>
+                            <div class="video-overlay">
+                                <span class="play-icon">▶</span>
+                            </div>
+                        </div>
+                        <div class="video-info">
+                            <h3 class="video-title">病院の廃墟で起きた超常現象</h3>
+                            <p class="video-description">
+                                閉鎖された病院の廃墟で撮影された映像。突然響く足音、
+                                動く医療器具...現場で何が起きているのか？
+                            </p>
+                            <div class="video-meta">
+                                <span class="video-category">心霊現象</span>
+                                <span class="video-duration">18:42</span>
+                                <span class="video-rating">★★★★★</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="video-card" data-category="mystery">
+                        <div class="video-thumbnail">
+                            <iframe src="https://www.youtube.com/embed/dQw4w9WgXcQ" 
+                                    title="時間が逆行する不思議な映像" 
+                                    frameborder="0" 
+                                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+                                    allowfullscreen>
+                            </iframe>
+                            <div class="video-overlay">
+                                <span class="play-icon">▶</span>
+                            </div>
+                        </div>
+                        <div class="video-info">
+                            <h3 class="video-title">時間が逆行する不思議な映像</h3>
+                            <p class="video-description">
+                                ある家庭で撮影された不可解な映像。時計の針が逆回転し、
+                                物体が重力に逆らって動く様子が記録されている。
+                            </p>
+                            <div class="video-meta">
+                                <span class="video-category">謎の映像</span>
+                                <span class="video-duration">12:08</span>
+                                <span class="video-rating">★★★☆☆</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="load-more">
+                    <button class="btn btn-secondary" onclick="loadMoreVideos()">もっと見る</button>
+                </div>
+            </div>
+        </section>
+
+        <section class="video-warning">
+            <div class="container">
+                <div class="warning-content">
+                    <h3>⚠️ 視聴上の注意 ⚠️</h3>
+                    <ul>
+                        <li>心臓の弱い方、妊娠中の方は視聴をお控えください</li>
+                        <li>深夜の一人での視聴は推奨しません</li>
+                        <li>音量は適切に調整してください</li>
+                        <li>気分が悪くなった場合は即座に視聴を中止してください</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 見て読んでゾッとする心霊サイト. All rights reserved.</p>
+            <p class="disclaimer">※動画の内容について当サイトは責任を負いません。視聴は自己責任でお願いします。</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script src="videos.js"></script>
+</body>
+</html>

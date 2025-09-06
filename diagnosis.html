@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>心霊診断・占い - 見て読んでゾッとする心霊サイト</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@300;400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="fog-overlay"></div>
+    
+    <header class="header">
+        <nav class="nav">
+            <div class="logo">
+                <h1><a href="index.html">見て読んでゾッとする心霊サイト</a></h1>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">ホーム</a></li>
+                <li><a href="stories.html" class="nav-link">怖い話特集</a></li>
+                <li><a href="videos.html" class="nav-link">動画特集</a></li>
+                <li><a href="spots.html" class="nav-link">心霊スポット</a></li>
+                <li><a href="diagnosis.html" class="nav-link active">心霊診断</a></li>
+                <li><a href="live.html" class="nav-link">リアルタイム体験談</a></li>
+                <li><a href="submit.html" class="nav-link">投稿する</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </nav>
+    </header>
+
+    <main class="main">
+        <section class="page-hero">
+            <div class="container">
+                <h1 class="page-title">心霊診断・占い</h1>
+                <p class="page-description">あなたの霊感度や心霊との相性を診断します</p>
+            </div>
+        </section>
+
+        <section class="diagnosis-section">
+            <div class="container">
+                <div class="diagnosis-types">
+                    <div class="diagnosis-card active" data-type="spiritual">
+                        <h3>霊感度診断</h3>
+                        <p>あなたの霊感の強さを測定します</p>
+                    </div>
+                    <div class="diagnosis-card" data-type="compatibility">
+                        <h3>心霊相性診断</h3>
+                        <p>どんな霊との相性が良いかを診断</p>
+                    </div>
+                    <div class="diagnosis-card" data-type="protection">
+                        <h3>霊的防御力診断</h3>
+                        <p>悪霊から身を守る力を測定</p>
+                    </div>
+                </div>
+
+                <div class="diagnosis-form" id="diagnosisForm">
+                    <div class="question-container">
+                        <div class="question" data-question="1">
+                            <h3>質問 1/10</h3>
+                            <p>夜中に一人でいる時、説明のつかない気配や存在感を感じることがありますか？</p>
+                            <div class="answers">
+                                <button class="answer-btn" data-score="3">頻繁に感じる（月に5回以上）</button>
+                                <button class="answer-btn" data-score="2">時々感じる（月に1-4回）</button>
+                                <button class="answer-btn" data-score="1">稀に感じる（年に数回）</button>
+                                <button class="answer-btn" data-score="0">全く感じない</button>
+                            </div>
+                        </div>
+
+                        <div class="question" data-question="2">
+                            <h3>質問 2/10</h3>
+                            <p>写真に写る光の玉（オーブ）を見たことがありますか？</p>
+                            <div class="answers">
+                                <button class="answer-btn" data-score="3">何度もある</button>
+                                <button class="answer-btn" data-score="2">数回ある</button>
+                                <button class="answer-btn" data-score="1">1回だけある</button>
+                                <button class="answer-btn" data-score="0">見たことがない</button>
+                            </div>
+                        </div>
+
+                        <div class="question" data-question="3">
+                            <h3>質問 3/10</h3>
+                            <p>金縛りにあったことはありますか？</p>
+                            <div class="answers">
+                                <button class="answer-btn" data-score="3">頻繁にある</button>
+                                <button class="answer-btn" data-score="2">時々ある</button>
+                                <button class="answer-btn" data-score="1">1回だけある</button>
+                                <button class="answer-btn" data-score="0">ない</button>
+                            </div>
+                        </div>
+
+                        <div class="question" data-question="4">
+                            <h3>質問 4/10</h3>
+                            <p>動物が特定の場所を嫌がることがありますか？</p>
+                            <div class="answers">
+                                <button class="answer-btn" data-score="3">よく気づく</button>
+                                <button class="answer-btn" data-score="2">たまに気づく</button>
+                                <button class="answer-btn" data-score="1">あまり気づかない</button>
+                                <button class="answer-btn" data-score="0">全く気づかない</button>
+                            </div>
+                        </div>
+
+                        <div class="question" data-question="5">
+                            <h3>質問 5/10</h3>
+                            <p>直感や第六感が当たることが多いですか？</p>
+                            <div class="answers">
+                                <button class="answer-btn" data-score="3">とてもよく当たる</button>
+                                <button class="answer-btn" data-score="2">まあまあ当たる</button>
+                                <button class="answer-btn" data-score="1">あまり当たらない</button>
+                                <button class="answer-btn" data-score="0">全く当たらない</button>
+                            </div>
+                        </div>
+
+                        <div class="question" data-question="6">
+                            <h3>質問 6/10</h3>
+                            <p>古い建物や神社で特別な感覚を覚えますか？</p>
+                            <div class="answers">
+                                <button class="answer-btn" data-score="3">強く感じる</button>
+                                <button class="answer-btn" data-score="2">少し感じる</button>
+                                <button class="answer-btn" data-score="1">あまり感じない</button>
+                                <button class="answer-btn" data-score="0">全く感じない</button>
+                            </div>
+                        </div>
+
+                        <div class="question" data-question="7">
+                            <h3>質問 7/10</h3>
+                            <p>夢で亡くなった人に会うことがありますか？</p>
+                            <div class="answers">
+                                <button class="answer-btn" data-score="3">よくある</button>
+                                <button class="answer-btn" data-score="2">たまにある</button>
+                                <button class="answer-btn" data-score="1">ほとんどない</button>
+                                <button class="answer-btn" data-score="0">全くない</button>
+                            </div>
+                        </div>
+
+                        <div class="question" data-question="8">
+                            <h3>質問 8/10</h3>
+                            <p>電化製品が勝手に動いたり故障したりしますか？</p>
+                            <div class="answers">
+                                <button class="answer-btn" data-score="3">よくある</button>
+                                <button class="answer-btn" data-score="2">たまにある</button>
+                                <button class="answer-btn" data-score="1">ほとんどない</button>
+                                <button class="answer-btn" data-score="0">全くない</button>
+                            </div>
+                        </div>
+
+                        <div class="question" data-question="9">
+                            <h3>質問 9/10</h3>
+                            <p>人の感情や体調を敏感に察知できますか？</p>
+                            <div class="answers">
+                                <button class="answer-btn" data-score="3">とても敏感</button>
+                                <button class="answer-btn" data-score="2">まあまあ敏感</button>
+                                <button class="answer-btn" data-score="1">あまり敏感でない</button>
+                                <button class="answer-btn" data-score="0">全く敏感でない</button>
+                            </div>
+                        </div>
+
+                        <div class="question" data-question="10">
+                            <h3>質問 10/10</h3>
+                            <p>パワーストーンやお守りの効果を実感しますか？</p>
+                            <div class="answers">
+                                <button class="answer-btn" data-score="3">強く実感する</button>
+                                <button class="answer-btn" data-score="2">少し実感する</button>
+                                <button class="answer-btn" data-score="1">あまり実感しない</button>
+                                <button class="answer-btn" data-score="0">全く実感しない</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="progress-bar">
+                        <div class="progress" id="progressBar"></div>
+                    </div>
+                </div>
+
+                <div class="result-section" id="resultSection" style="display: none;">
+                    <div class="result-card">
+                        <h2 id="resultTitle">診断結果</h2>
+                        <div class="result-score">
+                            <span id="resultScore">0</span>/30点
+                        </div>
+                        <div class="result-level">
+                            <span id="resultLevel">霊感レベル</span>
+                        </div>
+                        <p id="resultDescription">あなたの霊感についての詳細な説明がここに表示されます。</p>
+                        <div class="result-advice">
+                            <h4>アドバイス</h4>
+                            <p id="resultAdvice">あなたへのアドバイスがここに表示されます。</p>
+                        </div>
+                        <div class="result-actions">
+                            <button class="btn btn-primary" onclick="restartDiagnosis()">もう一度診断する</button>
+                            <button class="btn btn-secondary" onclick="shareResult()">結果をシェア</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="popular-diagnoses">
+            <div class="container">
+                <h2 class="section-title">人気の診断結果</h2>
+                <div class="popular-grid">
+                    <div class="popular-item">
+                        <h4>超高霊感者</h4>
+                        <p>全体の5%の希少な霊感の持ち主</p>
+                        <span class="percentage">5%</span>
+                    </div>
+                    <div class="popular-item">
+                        <h4>霊感中級者</h4>
+                        <p>バランスの取れた霊感レベル</p>
+                        <span class="percentage">35%</span>
+                    </div>
+                    <div class="popular-item">
+                        <h4>霊感初心者</h4>
+                        <p>これから開花する可能性あり</p>
+                        <span class="percentage">45%</span>
+                    </div>
+                    <div class="popular-item">
+                        <h4>霊感なし</h4>
+                        <p>現実主義で合理的な思考</p>
+                        <span class="percentage">15%</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 見て読んでゾッとする心霊サイト. All rights reserved.</p>
+            <p class="disclaimer">※診断結果は娯楽目的です。医学的・科学的根拠はありません。</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script src="diagnosis.js"></script>
+</body>
+</html>

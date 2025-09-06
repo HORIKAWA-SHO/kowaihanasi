@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>怖い話特集 - 見て読んでゾッとする心霊サイト</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@300;400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="fog-overlay"></div>
+    
+    <header class="header">
+        <nav class="nav">
+            <div class="logo">
+                <h1><a href="index.html">見て読んでゾッとする心霊サイト</a></h1>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">ホーム</a></li>
+                <li><a href="stories.html" class="nav-link active">怖い話特集</a></li>
+                <li><a href="videos.html" class="nav-link">動画特集</a></li>
+                <li><a href="spots.html" class="nav-link">心霊スポット</a></li>
+                <li><a href="diagnosis.html" class="nav-link">心霊診断</a></li>
+                <li><a href="live.html" class="nav-link">リアルタイム体験談</a></li>
+                <li><a href="submit.html" class="nav-link">投稿する</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </nav>
+    </header>
+
+    <main class="main">
+        <section class="page-hero">
+            <div class="container">
+                <h1 class="page-title">怖い話特集</h1>
+                <p class="page-description">実際に体験された恐怖の体験談を厳選してお届けします</p>
+            </div>
+        </section>
+
+        <section class="stories-section">
+            <div class="container">
+                <div class="stories-filter">
+                    <button class="filter-btn active" data-category="all">すべて</button>
+                    <button class="filter-btn" data-category="ghost">霊体験</button>
+                    <button class="filter-btn" data-category="urban">都市伝説</button>
+                    <button class="filter-btn" data-category="mystery">不可解な出来事</button>
+                    <button class="filter-btn" data-category="curse">呪い・祟り</button>
+                </div>
+
+                <div class="stories-grid">
+                    <article class="story-card" data-category="ghost">
+                        <div class="story-header">
+                            <h3 class="story-title">深夜のエレベーター</h3>
+                            <span class="story-category">霊体験</span>
+                        </div>
+                        <div class="story-preview">
+                            <p>マンションの13階に住んでいた時の話です。深夜2時頃、エレベーターで帰宅していると、5階で止まりました。ドアが開いたのですが、誰も乗ってきません。しかし、なぜか...</p>
+                        </div>
+                        <div class="story-meta">
+                            <span class="story-date">2024/01/15</span>
+                            <span class="story-rating">★★★★☆</span>
+                        </div>
+                        <button class="read-more-btn" onclick="openStory('elevator')">続きを読む</button>
+                    </article>
+
+                    <article class="story-card" data-category="mystery">
+                        <div class="story-header">
+                            <h3 class="story-title">消えた同級生</h3>
+                            <span class="story-category">不可解な出来事</span>
+                        </div>
+                        <div class="story-preview">
+                            <p>高校時代の同級生の話です。彼女は突然学校に来なくなりました。家族に聞いても「そんな子はいない」と言われ、クラス名簿からも名前が消えていて...</p>
+                        </div>
+                        <div class="story-meta">
+                            <span class="story-date">2024/01/12</span>
+                            <span class="story-rating">★★★★★</span>
+                        </div>
+                        <button class="read-more-btn" onclick="openStory('classmate')">続きを読む</button>
+                    </article>
+
+                    <article class="story-card" data-category="urban">
+                        <div class="story-header">
+                            <h3 class="story-title">赤い服の女</h3>
+                            <span class="story-category">都市伝説</span>
+                        </div>
+                        <div class="story-preview">
+                            <p>地元で有名な都市伝説があります。深夜の踏切で赤い服を着た女性を見ると、必ず不幸が起こるという話です。私は信じていませんでしたが、ある夜...</p>
+                        </div>
+                        <div class="story-meta">
+                            <span class="story-date">2024/01/10</span>
+                            <span class="story-rating">★★★☆☆</span>
+                        </div>
+                        <button class="read-more-btn" onclick="openStory('redwoman')">続きを読む</button>
+                    </article>
+
+                    <article class="story-card" data-category="curse">
+                        <div class="story-header">
+                            <h3 class="story-title">古い人形の呪い</h3>
+                            <span class="story-category">呪い・祟り</span>
+                        </div>
+                        <div class="story-preview">
+                            <p>祖母の家を整理していた時、古い日本人形を見つけました。捨てるのも可哀想だと思い、自宅に持ち帰ったのですが、その日から奇妙なことが...</p>
+                        </div>
+                        <div class="story-meta">
+                            <span class="story-date">2024/01/08</span>
+                            <span class="story-rating">★★★★☆</span>
+                        </div>
+                        <button class="read-more-btn" onclick="openStory('doll')">続きを読む</button>
+                    </article>
+
+                    <article class="story-card" data-category="ghost">
+                        <div class="story-header">
+                            <h3 class="story-title">病院の夜勤</h3>
+                            <span class="story-category">霊体験</span>
+                        </div>
+                        <div class="story-preview">
+                            <p>看護師をしていた頃の話です。夜勤中、空室のはずの病室から呼び鈴が鳴りました。確認しに行くと部屋は空っぽでしたが、ベッドに人の形が...</p>
+                        </div>
+                        <div class="story-meta">
+                            <span class="story-date">2024/01/05</span>
+                            <span class="story-rating">★★★★★</span>
+                        </div>
+                        <button class="read-more-btn" onclick="openStory('hospital')">続きを読む</button>
+                    </article>
+
+                    <article class="story-card" data-category="mystery">
+                        <div class="story-header">
+                            <h3 class="story-title">時が止まった駅</h3>
+                            <span class="story-category">不可解な出来事</span>
+                        </div>
+                        <div class="story-preview">
+                            <p>終電で帰宅途中、見たことのない駅で電車が止まりました。駅名表示は真っ黒で、ホームには昭和時代の服装をした人たちが立っていて...</p>
+                        </div>
+                        <div class="story-meta">
+                            <span class="story-date">2024/01/03</span>
+                            <span class="story-rating">★★★★☆</span>
+                        </div>
+                        <button class="read-more-btn" onclick="openStory('station')">続きを読む</button>
+                    </article>
+                </div>
+
+                <div class="load-more">
+                    <button class="btn btn-secondary" onclick="loadMoreStories()">もっと読む</button>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Story Modal -->
+    <div id="storyModal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeStory()">&times;</span>
+            <div id="storyContent">
+                <!-- Story content will be loaded here -->
+            </div>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 見て読んでゾッとする心霊サイト. All rights reserved.</p>
+            <p class="disclaimer">※これらの話は投稿者の体験談であり、事実を保証するものではありません。</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script src="stories.js"></script>
+</body>
+</html>

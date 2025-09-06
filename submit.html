@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>体験談投稿 - 見て読んでゾッとする心霊サイト</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@300;400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="fog-overlay"></div>
+    
+    <header class="header">
+        <nav class="nav">
+            <div class="logo">
+                <h1><a href="index.html">見て読んでゾッとする心霊サイト</a></h1>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">ホーム</a></li>
+                <li><a href="stories.html" class="nav-link">怖い話特集</a></li>
+                <li><a href="videos.html" class="nav-link">動画特集</a></li>
+                <li><a href="spots.html" class="nav-link">心霊スポット</a></li>
+                <li><a href="diagnosis.html" class="nav-link">心霊診断</a></li>
+                <li><a href="live.html" class="nav-link">リアルタイム体験談</a></li>
+                <li><a href="submit.html" class="nav-link active">投稿する</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </nav>
+    </header>
+
+    <main class="main">
+        <section class="page-hero">
+            <div class="container">
+                <h1 class="page-title">体験談投稿</h1>
+                <p class="page-description">あなたの恐怖体験を投稿して、他の人と共有しましょう</p>
+            </div>
+        </section>
+
+        <section class="submit-section">
+            <div class="container">
+                <div class="submit-form-container">
+                    <form id="storySubmitForm" class="submit-form">
+                        <div class="form-group">
+                            <label for="storyTitle">タイトル <span class="required">*</span></label>
+                            <input type="text" id="storyTitle" name="title" required placeholder="例：深夜のエレベーター">
+                            <small class="form-help">体験談のタイトルを入力してください（50文字以内）</small>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="storyCategory">カテゴリー <span class="required">*</span></label>
+                            <select id="storyCategory" name="category" required>
+                                <option value="">選択してください</option>
+                                <option value="ghost">霊体験</option>
+                                <option value="urban">都市伝説</option>
+                                <option value="mystery">不可解な出来事</option>
+                                <option value="curse">呪い・祟り</option>
+                                <option value="other">その他</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="storyLocation">場所</label>
+                            <input type="text" id="storyLocation" name="location" placeholder="例：東京都渋谷区">
+                            <small class="form-help">体験した場所（都道府県・市区町村レベルで）</small>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="storyDate">体験時期</label>
+                            <input type="text" id="storyDate" name="date" placeholder="例：2023年夏頃">
+                            <small class="form-help">いつ頃の体験かを教えてください</small>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="storyContent">体験談 <span class="required">*</span></label>
+                            <textarea id="storyContent" name="content" required placeholder="あなたの体験談を詳しく教えてください..."></textarea>
+                            <small class="form-help">詳細に体験談を記述してください（2000文字以内）</small>
+                            <div class="character-count">
+                                <span id="charCount">0</span> / 2000文字
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="authorName">投稿者名</label>
+                            <input type="text" id="authorName" name="author" placeholder="匿名希望">
+                            <small class="form-help">空欄の場合は「匿名」として投稿されます</small>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="authorAge">年代</label>
+                            <select id="authorAge" name="age">
+                                <option value="">選択しない</option>
+                                <option value="10s">10代</option>
+                                <option value="20s">20代</option>
+                                <option value="30s">30代</option>
+                                <option value="40s">40代</option>
+                                <option value="50s">50代</option>
+                                <option value="60s">60代以上</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group checkbox-group">
+                            <label class="checkbox-label">
+                                <input type="checkbox" id="agreeTerms" name="agree" required>
+                                <span class="checkmark"></span>
+                                <a href="#terms" onclick="showTerms()">利用規約</a>に同意します <span class="required">*</span>
+                            </label>
+                        </div>
+
+                        <div class="form-group checkbox-group">
+                            <label class="checkbox-label">
+                                <input type="checkbox" id="allowEdit" name="allowEdit">
+                                <span class="checkmark"></span>
+                                編集・校正を許可します（読みやすくするための軽微な修正）
+                            </label>
+                        </div>
+
+                        <div class="form-actions">
+                            <button type="button" class="btn btn-secondary" onclick="previewStory()">プレビュー</button>
+                            <button type="submit" class="btn btn-primary">投稿する</button>
+                        </div>
+                    </form>
+                </div>
+
+                <div class="submission-guidelines">
+                    <h3>投稿ガイドライン</h3>
+                    <ul>
+                        <li>実際に体験された話のみ投稿してください</li>
+                        <li>個人を特定できる情報は含めないでください</li>
+                        <li>他人の著作権を侵害する内容は禁止です</li>
+                        <li>過度に暴力的・性的な表現は控えてください</li>
+                        <li>法的に問題のある内容は投稿できません</li>
+                        <li>投稿された内容は管理者が確認後に公開されます</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section class="recent-submissions">
+            <div class="container">
+                <h2 class="section-title">最近の投稿</h2>
+                <div class="recent-stories">
+                    <div class="recent-story">
+                        <h4>夜中の病院で</h4>
+                        <p>看護師をしていた時の体験です...</p>
+                        <span class="recent-date">2024/01/15</span>
+                    </div>
+                    <div class="recent-story">
+                        <h4>古いアパートの住人</h4>
+                        <p>引っ越した先のアパートで不可解な...</p>
+                        <span class="recent-date">2024/01/14</span>
+                    </div>
+                    <div class="recent-story">
+                        <h4>踏切での出来事</h4>
+                        <p>深夜の踏切で見た赤い服の女性...</p>
+                        <span class="recent-date">2024/01/13</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Preview Modal -->
+    <div id="previewModal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closePreview()">&times;</span>
+            <h2>投稿プレビュー</h2>
+            <div id="previewContent">
+                <!-- Preview content will be loaded here -->
+            </div>
+            <div class="preview-actions">
+                <button class="btn btn-secondary" onclick="closePreview()">編集に戻る</button>
+                <button class="btn btn-primary" onclick="submitFromPreview()">このまま投稿</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Terms Modal -->
+    <div id="termsModal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeTerms()">&times;</span>
+            <h2>利用規約</h2>
+            <div class="terms-content">
+                <h3>投稿に関する規約</h3>
+                <ol>
+                    <li>投稿される内容は実体験に基づくものとしてください</li>
+                    <li>個人情報や他人のプライバシーを侵害する内容は禁止します</li>
+                    <li>著作権を侵害する内容の投稿は禁止します</li>
+                    <li>法律に違反する内容や犯罪を助長する内容は禁止します</li>
+                    <li>投稿された内容の著作権は投稿者に帰属しますが、当サイトでの利用を許諾いただきます</li>
+                    <li>管理者は投稿内容を確認し、不適切と判断した場合は掲載を見送る場合があります</li>
+                    <li>投稿者は虚偽の情報を投稿しないことに同意します</li>
+                </ol>
+                <h3>免責事項</h3>
+                <p>当サイトは投稿された内容の真偽について保証するものではありません。投稿内容に関するトラブルについて、当サイトは一切の責任を負いません。</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Success Modal -->
+    <div id="successModal" class="modal">
+        <div class="modal-content success-modal">
+            <h2>投稿完了</h2>
+            <p>体験談の投稿ありがとうございました！</p>
+            <p>管理者による確認後、サイトに掲載されます。</p>
+            <button class="btn btn-primary" onclick="closeSuccess()">閉じる</button>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 見て読んでゾッとする心霊サイト. All rights reserved.</p>
+            <p class="disclaimer">※投稿された内容は管理者が確認後に公開されます。</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script src="submit.js"></script>
+</body>
+</html>
